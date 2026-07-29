@@ -20,9 +20,7 @@ I am a results-driven GIS Specialist and Hydrologist with a B.Sc. in Meteorology
 
 ### 🚀 Featured Independent Projects
 
-* 🗺️ **Machakos Web-GIS Pipeline:** Python-driven API integration extracting and mapping simulated field data using Folium. *(In Development)*
-* 🌦️ **Semi-Arid Climate Intelligence:** Precipitation profiling leveraging Google Earth Engine to extract CHIRPS bimodal rainfall trends for Machakos County. *(In Development)*
-* 🌳 **Precision LULC Cartography:** Land Use/Land Cover classification and change detection utilizing strict administrative boundary masking. *(In Development)*
+
 
 ---
 *Open to collaborations in hydro-informatics, climate tech, and spatial data science.*
